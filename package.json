@@ -1,0 +1,15 @@
+{
+  "name": "smart-campus-simplified",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-friendly Smart Campus full-stack project",
+  "scripts": {
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "build": "npm --prefix frontend run build"
+  },
+  "engines": {
+    "node": ">=16.20.2"
+  }
+}
